@@ -1,0 +1,5 @@
+{
+  "scanned_text_files": 96,
+  "findings": [],
+  "scope": "Deliverable source and documentation; dependencies/build output and omitted .env not included. Pattern-based scan, not a security certification."
+}

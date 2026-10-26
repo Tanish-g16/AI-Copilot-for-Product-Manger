@@ -1,0 +1,42 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> frontend@0.0.0 build
+> vite build
+
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 2612 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                             1.20 kB │ gzip:  0.60 kB
+dist/assets/index-Cuvpc3sa.css             62.23 kB │ gzip: 10.72 kB
+dist/assets/clock-BpLhdIw8.js               0.19 kB │ gzip:  0.18 kB
+dist/assets/rotate-ccw-twzTZaSz.js          0.23 kB │ gzip:  0.20 kB
+dist/assets/download-BQndlI3t.js            0.26 kB │ gzip:  0.21 kB
+dist/assets/circle-alert-Bet7BzMo.js        0.30 kB │ gzip:  0.22 kB
+dist/assets/tooltipContext-C-an6x-5.js      0.51 kB │ gzip:  0.27 kB
+dist/assets/trash-CbSnvpXX.js               0.55 kB │ gzip:  0.32 kB
+dist/assets/Skeleton-C90JSo9v.js            0.69 kB │ gzip:  0.33 kB
+dist/assets/pen-Cwt8rwes.js                 0.92 kB │ gzip:  0.50 kB
+dist/assets/product-BMQSC-oa.js             1.18 kB │ gzip:  0.69 kB
+dist/assets/Select-CipEgCV-.js              1.37 kB │ gzip:  0.72 kB
+dist/assets/CopilotPage-DlxO9VN9.js         2.77 kB │ gzip:  1.29 kB
+dist/assets/shared-5ocZyAlk.js              3.17 kB │ gzip:  1.41 kB
+dist/assets/ReportsPage-C5wn4RCr.js         3.20 kB │ gzip:  1.38 kB
+dist/assets/simulation-BW-ngSTt.js          4.09 kB │ gzip:  1.93 kB
+dist/assets/DocumentsPage-B6wCFfXC.js       5.22 kB │ gzip:  2.04 kB
+dist/assets/RoadmapPage-ISZIhf0D.js         6.85 kB │ gzip:  2.18 kB
+dist/assets/CartesianGrid-DLzYGE8x.js       6.88 kB │ gzip:  2.49 kB
+dist/assets/CsvImportModal-wQY5NVyv.js      8.29 kB │ gzip:  3.18 kB
+dist/assets/AreaChart-DO1uJEie.js          19.09 kB │ gzip:  6.05 kB
+dist/assets/BarChart-DYclnBTH.js           20.54 kB │ gzip:  6.81 kB
+dist/assets/AnalyticsPage-DBQ-A4VI.js      24.80 kB │ gzip:  6.04 kB
+dist/assets/FeedbackPage-BueIngid.js       27.15 kB │ gzip:  6.77 kB
+dist/assets/IntelligencePage-CQZx8AUH.js   28.74 kB │ gzip:  9.19 kB
+dist/assets/TicketsPage-Dd_6LP-R.js        31.10 kB │ gzip:  7.97 kB
+dist/assets/DashboardPage-tfmbCfqb.js      47.55 kB │ gzip: 12.46 kB
+dist/assets/Button-BAr5qnfH.js            219.24 kB │ gzip: 72.87 kB
+dist/assets/index-jP293htT.js             305.59 kB │ gzip: 92.54 kB
+dist/assets/CartesianChart-Z1wtuGVI.js    332.19 kB │ gzip: 97.34 kB
+
+✓ built in 347ms

@@ -1,0 +1,69 @@
+{
+  "passed": 16,
+  "results": [
+    {
+      "name": "Feature create, edit scoring, search and persistence",
+      "passed": true
+    },
+    {
+      "name": "Insights evidence, pain points, feature clusters and prioritization views",
+      "passed": true
+    },
+    {
+      "name": "PRD generation, 17 sections, editing, preview, Markdown export",
+      "passed": true
+    },
+    {
+      "name": "Story generation, criteria editing, save and reload",
+      "passed": true
+    },
+    {
+      "name": "Milestone CRUD and feature-to-roadmap scheduling",
+      "passed": true
+    },
+    {
+      "name": "Kanban status changes, timeline and list persist",
+      "passed": true
+    },
+    {
+      "name": "Roadmap recommendations visible and explicitly simulated",
+      "passed": true
+    },
+    {
+      "name": "Reports derive released count and export a persisted snapshot",
+      "passed": true
+    },
+    {
+      "name": "Copilot context, response sources and history reload",
+      "passed": true
+    },
+    {
+      "name": "CSV file upload reads actual quoted data",
+      "passed": true
+    },
+    {
+      "name": "Workspace isolation by URL and reload",
+      "passed": true
+    },
+    {
+      "name": "Workspace selector keeps URL and records aligned",
+      "passed": true
+    },
+    {
+      "name": "Global search finds persisted workspace record",
+      "passed": true
+    },
+    {
+      "name": "All Phase 3–5 routes render in mobile light and dark without horizontal page overflow",
+      "passed": true
+    },
+    {
+      "name": "Phase 2 route regression and unknown route handling",
+      "passed": true
+    },
+    {
+      "name": "No browser runtime exceptions",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> frontend@0.0.0 test
+> node --test src/__tests__/*.test.js
+
+✔ Axios sends JSON to workspace endpoint with credentials (3.184221ms)
+✔ FastAPI 422 detail arrays normalize to renderable messages (1.061123ms)
+▶ AI Product Manager Copilot - Phase 2 Functional Verification
+  ▶ 1. Customer Feedback Management Workflows
+    ✔ should create new feedback and persist to workspace storage (614.254145ms)
+    ✔ should edit existing feedback and update storage (563.281249ms)
+    ✔ should delete feedback and remove from workspace storage (543.168589ms)
+    ✔ should filter feedback by search text, sentiment, and category (542.861126ms)
+    ✔ should handle batch CSV ingestion and persist records (631.609726ms)
+  ✔ 1. Customer Feedback Management Workflows (2896.612897ms)
+  ▶ 2. Dashboard Synchronization & Workspace Isolation
+    ✔ should compute workspace counts dynamically from actual records without hardcoded numbers (151.929469ms)
+    ✔ should reflect actual feedback counts on dashboard overview KPIs and sentiment breakdown (414.910956ms)
+    ✔ should isolate mutations strictly to the target workspace (611.352571ms)
+  ✔ 2. Dashboard Synchronization & Workspace Isolation (1179.103366ms)
+  ▶ 3. Support Tickets Management Workflows
+    ✔ should create new ticket with SLA status and validate initial state (613.571426ms)
+    ✔ should update ticket status and reassign engineer (503.223733ms)
+    ✔ should delete ticket and update aggregate statistics (663.018678ms)
+  ✔ 3. Support Tickets Management Workflows (1780.38303ms)
+  ▶ 4. Product Analytics Telemetry & Date Range Filtering
+    ✔ should update user growth data points and KPIs across all date range selections (803.062446ms)
+    ✔ should provide complete retention cohort and funnel telemetry (200.201871ms)
+  ✔ 4. Product Analytics Telemetry & Date Range Filtering (1003.766974ms)
+✔ AI Product Manager Copilot - Phase 2 Functional Verification (6860.723408ms)
+✔ RICE calculates percentage confidence and rejects invalid effort (1.17334ms)
+✔ feature CRUD is persisted and isolated (2.534096ms)
+✔ themes retain evidence and clustering preserves requests (0.353374ms)
+✔ real CSV parser handles BOM, multiline quotes, aliases and rejects malformed data (0.678266ms)
+✔ corrupted storage does not leak seed data from another workspace (0.577536ms)
+✔ PRD generation has 17 sections, edits persist, linked stories protect deletion (4.921266ms)
+✔ generation rejects foreign feature and chat grounds selected context (1.392014ms)
+✔ roadmap integrates features, validates dates, blocks duplicates and links milestones (4.210702ms)
+✔ recommendations exclude scheduled items and reports persist snapshots (0.896169ms)
+✔ CSV export quotes data and neutralizes spreadsheet formulas (0.33696ms)
+ℹ tests 25
+ℹ suites 5
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7039.616392

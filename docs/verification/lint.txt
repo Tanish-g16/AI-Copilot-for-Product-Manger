@@ -1,0 +1,103 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> frontend@0.0.0 lint
+> oxlint
+
+src/services/feedbackService.js:173:46: warning eslint(no-unused-vars): Parameter 'i' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/mocks/mockApi.js:8:3: warning eslint(no-unused-vars): Identifier 'mockSentimentBreakdown' is imported but never used. help: Consider removing this import.
+src/mocks/mockApi.js:9:3: warning eslint(no-unused-vars): Identifier 'mockTopPainPoints' is imported but never used. help: Consider removing this import.
+src/mocks/mockApi.js:10:3: warning eslint(no-unused-vars): Identifier 'mockFeaturePriorities' is imported but never used. help: Consider removing this import.
+src/mocks/mockApi.js:120:23: warning eslint(no-unused-vars): Parameter 'workspaceId' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/components/charts/FeedbackTrendChart.jsx:73:30: warning react(static-components): Cannot create components during render help: Components created during render will reset their state each time they are created. Declare components outside of render
+src/app/router.jsx:12:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:13:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:14:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:15:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:17:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:21:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:22:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:24:10: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:34:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:35:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/app/router.jsx:36:7: warning react(only-export-components): Fast refresh only works when a file only exports components. Move your component(s) to a separate file.
+src/features/dashboard/components/QuickActionModal.jsx:5:10: warning eslint(no-unused-vars): Identifier 'Select' is imported but never used. help: Consider removing this import.
+src/features/dashboard/components/QuickActionModal.jsx:11:3: warning eslint(no-unused-vars): Identifier 'FileText' is imported but never used. help: Consider removing this import.
+src/features/dashboard/components/QuickActionModal.jsx:12:3: warning eslint(no-unused-vars): Identifier 'AlertCircle' is imported but never used. help: Consider removing this import.
+src/features/dashboard/components/QuickActionModal.jsx:169:10: warning eslint(no-unused-vars): Variable 'modelProvider' is declared but never used. Unused variables should start with a '_'. help: Consider removing this declaration.
+src/features/dashboard/components/QuickActionModal.jsx:169:25: warning eslint(no-unused-vars): Variable 'setModelProvider' is declared but never used. Unused variables should start with a '_'. help: Consider removing this declaration.
+src/features/analytics/components/AnalyticsKpis.jsx:2:10: warning eslint(no-unused-vars): Identifier 'Card' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/AnalyticsKpis.jsx:7:3: warning eslint(no-unused-vars): Identifier 'TrendingUp' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/AnalyticsKpis.jsx:9:3: warning eslint(no-unused-vars): Identifier 'Layers' is imported but never used. help: Consider removing this import.
+src/components/charts/SentimentDonutChart.jsx:39:32: warning react(static-components): Cannot create components during render help: Components created during render will reset their state each time they are created. Declare components outside of render
+src/features/dashboard/components/KpiMetricsGrid.jsx:3:10: warning eslint(no-unused-vars): Identifier 'Badge' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/ChurnAnalyticsCard.jsx:3:10: warning eslint(no-unused-vars): Identifier 'TrendingDown' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/ChurnAnalyticsCard.jsx:3:24: warning eslint(no-unused-vars): Identifier 'ShieldAlert' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/ChurnAnalyticsCard.jsx:3:37: warning eslint(no-unused-vars): Identifier 'DollarSign' is imported but never used. help: Consider removing this import.
+src/components/layout/WorkspaceSelector.jsx:6:46: warning eslint(no-unused-vars): Identifier 'Layers' is imported but never used. help: Consider removing this import.
+src/context/WorkspaceContext.jsx:75:17: warning react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.
+src/components/layout/Sidebar.jsx:22:3: warning eslint(no-unused-vars): Identifier 'ShieldAlert' is imported but never used. help: Consider removing this import.
+src/components/layout/Sidebar.jsx:23:3: warning eslint(no-unused-vars): Identifier 'Zap' is imported but never used. help: Consider removing this import.
+src/features/dashboard/DashboardPage.jsx:11:10: warning eslint(no-unused-vars): Identifier 'ImportFeedbackModal' is imported but never used. help: Consider removing this import.
+src/features/dashboard/DashboardPage.jsx:25:3: warning eslint(no-unused-vars): Identifier 'TrendingUp' is imported but never used. help: Consider removing this import.
+src/features/dashboard/DashboardPage.jsx:26:3: warning eslint(no-unused-vars): Identifier 'Layers' is imported but never used. help: Consider removing this import.
+src/features/dashboard/DashboardPage.jsx:28:3: warning eslint(no-unused-vars): Identifier 'ShieldCheck' is imported but never used. help: Consider removing this import.
+src/features/dashboard/DashboardPage.jsx:30:10: warning eslint(no-unused-vars): Identifier 'toast' is imported but never used. help: Consider removing this import.
+src/features/dashboard/DashboardPage.jsx:62:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/dashboard/DashboardPage.jsx:62:5: warning react-hooks(exhaustive-deps): React Hook useEffect has a missing dependency: 'fetchData' help: Either include it or remove the dependency array.
+src/__tests__/phase2_workflows.test.js:1:24: warning eslint(no-unused-vars): Identifier 'before' is imported but never used. help: Consider removing this import.
+src/__tests__/phase2_workflows.test.js:14:10: warning eslint(no-unused-vars): Identifier 'mockStorage' is imported but never used. help: Consider removing this import.
+src/context/ThemeContext.jsx:46:17: warning react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.
+src/components/layout/ModulePlaceholderPage.jsx:6:31: warning eslint(no-unused-vars): Identifier 'Layers' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/UserGrowthChart.jsx:6:3: warning eslint(no-unused-vars): Identifier 'Line' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/UserGrowthChart.jsx:14:10: warning eslint(no-unused-vars): Identifier 'TrendingUp' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/UserGrowthChart.jsx:14:22: warning eslint(no-unused-vars): Identifier 'Users' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/UserGrowthChart.jsx:20:9: warning eslint(no-unused-vars): Variable 'strokeColor' is declared but never used. Unused variables should start with a '_'. help: Consider removing this declaration.
+src/features/analytics/components/UserGrowthChart.jsx:21:9: warning eslint(no-unused-vars): Variable 'secondaryColor' is declared but never used. Unused variables should start with a '_'. help: Consider removing this declaration.
+src/features/analytics/components/UserGrowthChart.jsx:178:32: warning react(static-components): Cannot create components during render help: Components created during render will reset their state each time they are created. Declare components outside of render
+src/features/analytics/AnalyticsPage.jsx:13:10: warning eslint(no-unused-vars): Identifier 'Badge' is imported but never used. help: Consider removing this import.
+src/features/analytics/AnalyticsPage.jsx:15:3: warning eslint(no-unused-vars): Identifier 'BarChart3' is imported but never used. help: Consider removing this import.
+src/features/analytics/AnalyticsPage.jsx:16:3: warning eslint(no-unused-vars): Identifier 'Calendar' is imported but never used. help: Consider removing this import.
+src/features/analytics/AnalyticsPage.jsx:19:3: warning eslint(no-unused-vars): Identifier 'Sparkles' is imported but never used. help: Consider removing this import.
+src/features/analytics/AnalyticsPage.jsx:20:3: warning eslint(no-unused-vars): Identifier 'TrendingUp' is imported but never used. help: Consider removing this import.
+src/features/analytics/AnalyticsPage.jsx:47:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/analytics/components/ConversionFunnelChart.jsx:3:10: warning eslint(no-unused-vars): Identifier 'ArrowDown' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/ConversionFunnelChart.jsx:3:21: warning eslint(no-unused-vars): Identifier 'CheckCircle2' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/ConversionFunnelChart.jsx:3:35: warning eslint(no-unused-vars): Identifier 'TrendingDown' is imported but never used. help: Consider removing this import.
+src/features/feedback/components/FeedbackKpis.jsx:8:3: warning eslint(no-unused-vars): Identifier 'Clock' is imported but never used. help: Consider removing this import.
+src/features/feedback/components/FeedbackKpis.jsx:9:3: warning eslint(no-unused-vars): Identifier 'ArrowUpRight' is imported but never used. help: Consider removing this import.
+src/features/analytics/components/RetentionCohortChart.jsx:3:10: warning eslint(no-unused-vars): Identifier 'UserCheck' is imported but never used. help: Consider removing this import.
+src/components/layout/Header.jsx:19:3: warning eslint(no-unused-vars): Identifier 'ExternalLink' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketKpis.jsx:8:3: warning eslint(no-unused-vars): Identifier 'Users' is imported but never used. help: Consider removing this import.
+src/components/layout/GlobalSearchModal.jsx:20:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/feedback/components/FeedbackDetailDrawer.jsx:6:3: warning eslint(no-unused-vars): Identifier 'MessageSquareQuote' is imported but never used. help: Consider removing this import.
+src/features/feedback/components/FeedbackDetailDrawer.jsx:7:3: warning eslint(no-unused-vars): Identifier 'Building' is imported but never used. help: Consider removing this import.
+src/features/feedback/components/FeedbackDetailDrawer.jsx:13:3: warning eslint(no-unused-vars): Identifier 'Ticket' is imported but never used. help: Consider removing this import.
+src/features/workspace/shared.jsx:56:17: warning react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.
+src/features/workspace/shared.jsx:148:17: warning react(only-export-components): Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components.
+src/features/workspace/shared.jsx:68:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/feedback/components/FeedbackTable.jsx:22:3: warning eslint(no-unused-vars): Parameter 'sortBy' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/features/feedback/components/FeedbackTable.jsx:23:3: warning eslint(no-unused-vars): Parameter 'sortOrder' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/features/tickets/components/TicketModal.jsx:34:7: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/tickets/components/TicketTable.jsx:12:3: warning eslint(no-unused-vars): Identifier 'User' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketTable.jsx:13:3: warning eslint(no-unused-vars): Identifier 'AlertCircle' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketTable.jsx:23:3: warning eslint(no-unused-vars): Parameter 'sortBy' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/features/tickets/components/TicketTable.jsx:24:3: warning eslint(no-unused-vars): Parameter 'sortOrder' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/features/feedback/components/FeedbackModal.jsx:34:7: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/tickets/components/TicketDetailDrawer.jsx:6:3: warning eslint(no-unused-vars): Identifier 'LifeBuoy' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketDetailDrawer.jsx:7:3: warning eslint(no-unused-vars): Identifier 'Building' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketDetailDrawer.jsx:11:3: warning eslint(no-unused-vars): Identifier 'User' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketDetailDrawer.jsx:12:3: warning eslint(no-unused-vars): Identifier 'AlertTriangle' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketDetailDrawer.jsx:17:3: warning eslint(no-unused-vars): Identifier 'Layers' is imported but never used. help: Consider removing this import.
+src/features/tickets/components/TicketDetailDrawer.jsx:27:3: warning eslint(no-unused-vars): Parameter 'onAssigneeChange' is declared but never used. Unused parameters should start with a '_'. help: Consider removing this parameter.
+src/features/feedback/components/CsvImportModal.jsx:9:3: warning eslint(no-unused-vars): Identifier 'CheckCircle2' is imported but never used. help: Consider removing this import.
+src/features/feedback/components/CsvImportModal.jsx:10:3: warning eslint(no-unused-vars): Identifier 'AlertCircle' is imported but never used. help: Consider removing this import.
+src/features/feedback/components/CsvImportModal.jsx:12:3: warning eslint(no-unused-vars): Identifier 'Database' is imported but never used. help: Consider removing this import.
+src/features/tickets/TicketsPage.jsx:14:3: warning eslint(no-unused-vars): Identifier 'Filter' is imported but never used. help: Consider removing this import.
+src/features/tickets/TicketsPage.jsx:16:3: warning eslint(no-unused-vars): Identifier 'LifeBuoy' is imported but never used. help: Consider removing this import.
+src/features/tickets/TicketsPage.jsx:18:3: warning eslint(no-unused-vars): Identifier 'AlertCircle' is imported but never used. help: Consider removing this import.
+src/features/tickets/TicketsPage.jsx:127:14: warning eslint(no-unused-vars): Catch parameter 'err' is caught but never used. help: Consider handling this error.
+src/features/tickets/TicketsPage.jsx:140:14: warning eslint(no-unused-vars): Catch parameter 'err' is caught but never used. help: Consider handling this error.
+src/features/tickets/TicketsPage.jsx:78:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
+src/features/feedback/FeedbackPage.jsx:124:16: warning eslint(no-unused-vars): Catch parameter 'err' is caught but never used. help: Consider handling this error.
+src/features/feedback/FeedbackPage.jsx:135:14: warning eslint(no-unused-vars): Catch parameter 'err' is caught but never used. help: Consider handling this error.
+src/features/feedback/FeedbackPage.jsx:83:5: warning react(set-state-in-effect): Calling setState synchronously within an effect can trigger cascading renders help: Effects should synchronize React with external systems. Calling setState synchronously inside an effect starts another render and is usually unnecessary. Derive the value during render, initialize state directly, or update it from the event that caused the change. Use an effect only when synchronizing with an external system.
